@@ -1,0 +1,19 @@
+body {
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+
+/* Caixa vermelha individual de cada erro */
+
+.caixa-erro {
+    display: none;
+    margin-top: 6px;
+    padding: 8px 12px;
+    background-color: #f8d7da;
+    border: 1px solid #f5c2c7;
+    border-radius: 4px;
+    color: #842029;
+    font-size: 0.85rem;
+    border-color: #dc3545;
+}

@@ -1,0 +1,182 @@
+/* 
+    CONFIGURAÇÕES GERAIS
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff8f2;
+    color: #333;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* 
+    CABEÇALHO
+ */
+
+#cabecalho {
+    background-color: #e67e22;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 5px solid #c65d0e;
+}
+
+#cabecalho h1 {
+    color: white;
+    font-size: 36px;
+    margin: 0 0 10px 0;
+}
+
+#cabecalho p {
+    font-size: 18px;
+    margin: 0;
+    color: #fff3e8;
+}
+
+/* 
+    FOTO
+ */
+
+.foto {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.foto img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* 
+    SEÇÕES
+ */
+
+.contato,
+.resumo,
+.formacao,
+.experiencia,
+.competencia,
+.certificacoes,
+.idioma {
+    background-color: white;
+    width: 85%;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* 
+    TÍTULOS
+ */
+
+h2 {
+    color: #d35400;
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f5d6bd;
+    padding-bottom: 8px;
+}
+
+p {
+    font-size: 16px;
+}
+
+/* 
+    LISTAS
+ */
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+li::marker {
+    color: #e67e22;
+}
+
+/* 
+    LINKS
+ */
+
+a {
+    color: #d35400;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #a84300;
+    text-decoration: underline;
+}
+
+/* 
+    TABELA
+ */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #e67e22;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #ead8ca;
+}
+
+tr:nth-child(even) {
+    background-color: #fff5ed;
+}
+
+tr:hover {
+    background-color: #fce4d0;
+}
+
+/* 
+    EXPERIÊNCIA
+ */
+
+.experiencia p {
+    background-color: #fff5ed;
+    padding: 15px;
+    border-left: 4px solid #e67e22;
+}
+
+/* 
+    RODAPÉ
+ */
+
+#rodape {
+    background-color: #3d2b20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+#rodape p {
+    margin: 0;
+    font-size: 14px;
+}

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 10/08 - HTML</title>
+</head>
+<body>
+    <!-- COMENTARIOS -->
+
+    <!-- TITULOS -->
+    <h1 id="titulos"> Titulo H1 </h1>
+    <h2> Titulo H2 </h2>
+    <h3> Titulo H3 </h3>
+    <h4> Titulo H4 </h4>
+    <h5> Titulo H5 </h5>
+    <h6> Titulo H6 </h6>
+    <br>
+    <hr>
+    <br>
+    <!-- paragrafos -->
+     <h1>Paragrafos </h1>
+    <p id="paragrafos"> TAG de paragrafo serve pra escrever o texto!
+        <br>
+        pulei a linha com br
+        <br>.<br>.<br>
+        <strong> tag strong </strong> <br>
+        <em>tag em</em><br>
+        <b>negrito com tag b</b><br>
+        <i>italico com i </i><br>
+        <u>sublinhado com u</u><br>
+        <mark>texto marcado com mark</mark><br>
+        <small>menor com small</small><br>
+        <dell>riscado com dell</dell><br>
+        <ins>inserido com ins</ins><br>
+        <br>
+        Fórmula da agua: h<sub>2</sub>o <br>
+        potêmcia: 2<sub>2</sub> = 4
+        <br><br>
+
+        <hr>
+
+        <h1 id="listas">lista n ordenada</h1> 
+        <ul>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <li>item da lista </li>
+        </ul>
+
+        <h1>lista ordenada</h1> 
+        <ol>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <li>item da lista </li>
+        </ol>
+
+        <h1>lista misturada</h1> 
+
+        <ul>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <ol>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <li>item da lista </li>
+        </ol>
+        </ul>
+        <ol>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <ul>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <li>item da lista </li>
+            <li>item da lista </li>
+        </ul>
+        </ol>
+
+        <br>
+
+        <dl>
+            <dt>Titulo da lista</dt>
+            <dd>essa é uma lista de definiçoes</dd>
+        </dl>
+        <dl>
+            <dt>Titulo de outra lista</dt>
+            <dd>essa é uma outra lista de definiçoes</dd>
+        </dl>
+    </p>
+    <hr>
+    <h1>LINKS</h1>
+    <p> <h3>Link Externo:</h3> 
+        <a href="https://google.com.br" target="_blank">link do google</a>
+    </p><br>
+    <p> <h3>Link interno:</h3> <br>
+        <a href="#titulos">ancora da sessão de titulos</a> <br>
+        <a href="#paragrafos">ancora da sessão de paragrafos</a><br>
+        <a href="#listas">ancora da sessão de listas</a><br>
+    </p>
+    <p> <h3>Link interno para outra pagina:</h3> <br>
+        <a href="sobre.html">ir para sobre</a> <br>
+    </p>
+
+    <hr>
+
+    <h1> Imagens</h1>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/250px-HTML5_logo_and_wordmark.svg.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+        alt="imagem do logotipo do html"
+        width="400"
+        height="300">
+
+    <hr>
+
+    <h1> Tabelas</h1>
+
+    <h4>tabela classica</h4>
+    <table>
+        <tr>
+            <th>Aluno</th>
+            <th>Disciplina</th>
+            <th>Nota</th>
+        </tr>
+        <tr>
+            <td>Celia</td>
+            <td>PW1</td>
+            <td>10,0</td>
+        </tr>
+        <tr>
+            <td>Ralfe</td>
+            <td>PW2</td>
+            <td>03,0</td>
+        </tr>
+        <tr>
+            <td>Ralfe</td>
+            <td>PW3</td>
+            <td>01,0</td>
+        </tr>
+    </table>
+
+    <h4>tabela mesclada (coluna)</h4>
+    <table border="1">
+        <tr>
+            <th>Produtos</th>
+            <th>Janeiro</th>
+            <th>Fevereiro</th>
+            <th>Março</th>
+        </tr>
+        <tr>
+            <td>Agua</td>
+            <td>120</td>
+            <td>200</td>
+            <td>150</td>
+        </tr>
+        <tr>
+            <td>Refrigerante</td>
+            <td>220</td>
+            <td>240</td>
+            <td>180</td>
+        </tr>
+        <tr>
+            <td>Suco</td>
+            <td>150</td>
+            <td>210</td>
+            <td>450</td>
+        </tr>
+        <tr>
+            <td colspan="3">Total:</td>
+            <td>1542</td>
+        </tr>
+    </table>
+
+    <h4>tabela mesclada (linha)</h4>
+    <table border="1">
+        <tr>
+            <th>Dia</th>
+            <th>Manha</th>
+            <th>Tarde</th>
+        </tr>
+        <tr>
+            <td rowspan="2">Segunda-Feira</td>
+            <td>ITW</td>
+            <td>Algoritmos</td>
+        </tr>
+        <tr>
+            <td>Refrigerante</td>
+            <td>220</td>
+            <td>240</td>
+            <td>180</td>
+        </tr>
+        <tr>
+            <td>Suco</td>
+            <td>150</td>
+            <td>210</td>
+            <td>450</td>
+        </tr>
+        <tr>
+            <td colspan="3">Total:</td>
+            <td>1542</td>
+        </tr>
+    </table>
+
+</body>
+</html>

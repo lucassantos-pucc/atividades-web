@@ -1,0 +1,138 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+
+.cabecalho{
+    display: flex;
+	justify-content: space-between;
+    background-color: #1f4e79;
+    color: white;
+    padding: 20px;
+    padding-top: 0px;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.apresentacao{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    height: 250px;
+    align-items: center;
+}
+
+.apresentacao-texto{
+    width: 400px;
+    height: 250px;
+}
+.apresentacao-texto h2{
+    color:#1f4e79;
+}
+
+.apresentacao-texto a{
+    display: flex;
+    text-decoration: none;
+    color: white;
+    background-color: #1f4e79;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 30px;
+    justify-content: center;
+    width: 200px;
+}
+
+.destaque{
+    display: flex;
+	background-color: #eaf2f8;
+	border: 1px solid #5dade2;
+	border-radius: 10px;
+	padding: 10px;
+    align-items: center;
+    height: 90px;
+    width: 120px;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.numero{
+    color: #1f4e79;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.texto-alunos{
+    padding: 5px;
+}
+
+.secao-cursos{
+    background-color: #f2f2f2;
+    
+}
+
+.secao-cursos h2,h3{
+    color: #1f4e79;
+}
+
+.secao-cursos h2{
+    padding-top: 40px;
+    text-align: center;
+}
+
+.cursos{
+    display: flex;
+    text-align: left;
+	gap: 20px;
+	flex-wrap: wrap;
+	justify-content: center
+
+}
+
+.curso{
+    display: flex;
+    height: 270px;
+    width: 230px;
+    background-color: white;
+    border: 1px solid #c4c4c4;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.carga-horaria{
+    color: #239b59;
+    font-weight: 700;
+    width: 200px;
+}
+
+.curso a {
+    display: flex;
+    text-decoration: none;
+    color: white;
+    background-color: #1f4e79;
+    padding: 10px;
+    border-radius: 5px;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+}
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
